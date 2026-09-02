@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "889201836635",
+    "project_id": "solio-e1a85",
+    "storage_bucket": "solio-e1a85.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:889201836635:android:d1e094345d36b2e03cb57e",
+        "android_client_info": {
+          "package_name": "com.aistudio.solio.vxpq"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCNU_m0_YWlMvBe-a9nymlMCrB2e7TN1rQ"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

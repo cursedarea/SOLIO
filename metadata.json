@@ -1,0 +1,6 @@
+{
+  "name": "SOLIO",
+  "description": "Premium minimalist finance and expense tracker featuring sleek charts and modern numerical keypad budget planning.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
